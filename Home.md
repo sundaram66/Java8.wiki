@@ -1,7 +1,7 @@
-Welcome to the Java8 wiki!
+# Welcome to the Java8 wiki!
 
 
-Streams :
+## Streams :
 
 A Stream is a tool for building up complex operations on collections using a functional approach.
 
